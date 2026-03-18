@@ -1,5 +1,5 @@
 # Neptune Launcher | First python-based launcher.
-![Version](https://img.shields.io/badge/version-7.0.0--PRO--DESIGN-blue)
+![Version](https://img.shields.io/badge/version-0.4--beta-blue)
 ![Python](https://img.shields.io/badge/python-3.8+-green)
 ![UI](https://img.shields.io/badge/UI-CustomTkinter-orange)
 
